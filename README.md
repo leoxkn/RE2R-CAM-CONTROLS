@@ -197,6 +197,7 @@ This mod was developed with AI assistance (Claude by Anthropic). All features we
 ## License
 
 The code is public for reading and learning. All rights reserved; reuse or redistribution requires permission.
+RE2R-CAM-CONTROLS is an independent project, not affiliated with or endorsed by Capcom. RESIDENT EVIL 2 (2019) is a trademark of Capcom.
 
 ---
 
